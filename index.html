@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AR Fashions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <button id="menu" aria-label="Menu">☰</button>
+    <div class="logo">AR <b>Fashions</b></div>
+    <div class="links" id="links">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+    <div class="sp"></div>
+    <div class="search"><span>🔍</span><input id="search" placeholder="Search products…" aria-label="Search"></div>
+    <button class="btn" id="loginBtn">Login / Sign up</button>
+    <button class="btn cartb" id="cartBtn" aria-label="Cart">🛒<span class="cnt" id="cartCount">0</span></button>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="home">
+    <div>
+      <span class="tag">New Season 2026</span>
+      <h1>Wear your <span>style</span>, own the street.</h1>
+      <p>Premium T-shirts, trousers and shoes crafted for comfort and made to stand out. Free delivery on orders over $75.</p>
+      <div class="row">
+        <a href="#products" class="btn p" style="text-decoration:none">Shop Now</a>
+        <button class="btn" id="askBtn">Ask our assistant</button>
+      </div>
+    </div>
+    <div class="stage"><div class="ring" id="ring"></div></div>
+  </header>
+
+  <div class="feat">
+    <div><b>🚚 Free Shipping</b>On orders over $75</div>
+    <div><b>↩️ 30-Day Returns</b>Easy and hassle-free</div>
+    <div><b>🔒 Secure Checkout</b>Your data stays safe</div>
+    <div><b>⭐ Premium Quality</b>Loved by 10,000+ customers</div>
+  </div>
+
+  <!-- Products -->
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="filters" id="filters">
+      <button class="chip on" data-category="all">All</button>
+      <button class="chip" data-category="t">T-Shirts</button>
+      <button class="chip" data-category="p">Trousers</button>
+      <button class="chip" data-category="s">Shoes</button>
+      <select id="sort" aria-label="Sort products">
+        <option value="">Sort: Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div>
+      <h2>Contact Us</h2>
+      <p style="color:var(--mu);margin:10px 0">Questions about an order or sizing? We reply within 24 hours.</p>
+      <p>📧 support@arfashions.com<br>📞 +92 300 0000000<br>📍 Lahore, Pakistan</p>
+    </div>
+    <form id="contactForm">
+      <input class="fi" placeholder="Your name" required>
+      <input class="fi" type="email" placeholder="Email" required>
+      <textarea class="fi" rows="4" placeholder="How can we help?" required></textarea>
+      <button class="btn p">Send message</button>
+    </form>
+  </section>
+
+  <footer>© 2026 AR Fashions. All rights reserved.</footer>
+
+  <!-- Login / Sign up modal -->
+  <div class="ov" id="authModal">
+    <div class="md">
+      <button class="x" data-close>×</button>
+      <div class="tabs">
+        <button class="chip on" id="tabLogin">Login</button>
+        <button class="chip" id="tabSignup">Sign up</button>
+      </div>
+      <form id="authForm">
+        <input class="fi" id="nameInput" placeholder="Full name" style="display:none">
+        <input class="fi" type="email" placeholder="Email" required>
+        <input class="fi" type="password" placeholder="Password" required minlength="6">
+        <button class="btn p" id="authSubmit">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Cart modal -->
+  <div class="ov" id="cartModal">
+    <div class="md">
+      <button class="x" data-close>×</button>
+      <h3>Your Cart</h3>
+      <div id="cartItems"></div>
+      <p id="cartTotal" style="font-weight:700;margin:14px 0"></p>
+      <button class="btn p" style="width:100%" id="checkoutBtn">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Chatbot -->
+  <button id="cb" aria-label="Chat">💬</button>
+  <div id="cw">
+    <header>AR Assistant<small>● Online. Ask me anything</small></header>
+    <div id="ms"></div>
+    <div id="qr">
+      <button type="button">Shipping</button>
+      <button type="button">Returns</button>
+      <button type="button">Sizes</button>
+      <button type="button">Payment</button>
+      <button type="button">Shoes</button>
+    </div>
+    <form id="cf">
+      <input id="chatInput" placeholder="Type a message…" autocomplete="off">
+      <button class="btn p">Send</button>
+    </form>
+  </div>
+
+  <div id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
